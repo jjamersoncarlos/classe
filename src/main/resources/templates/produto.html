@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Produto</title>
+  </head>
+  <body>
+    <h1>Dados do Produto</h1>
+    <p>Nome: <span th:text="${produto.nome}"></span></p>
+    <p>Preco: <span th:text="${produto.preco}"></span></p>
+    <p>Quantidade: <span th:text="${produto.quantidade}"></span></p>
+    <p>Total: <span th:text="${produto.total}"></span></p>
+
+    <a href="/">Voltar</a>
+  </body>
+</html>
